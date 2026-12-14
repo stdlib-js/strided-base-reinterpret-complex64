@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "@stdlib/array-float32": "^0.2.3",
-    "@stdlib/types": "^0.5.1"
+    "@stdlib/types": "^0.6.0"
   },
   "devDependencies": {
     "@stdlib/array-buffer": "^0.2.3",
